@@ -1,4 +1,21 @@
 # QueueLess – Smart Queue Management System for Clinics
+## Screenshots
+
+| Admin dashboard | Analytics |
+|---|---|
+| ![Dashboard](screenshots/dashboard.png) | ![Analytics](screenshots/analytics.png) |
+
+| Patient's live token | Waiting-room TV display |
+|---|---|
+| ![Patient token](screenshots/patient-token.png) | ![TV display](screenshots/tv-display.png) |## Screenshots
+
+| Admin dashboard | Analytics |
+|---|---|
+| ![Dashboard](screenshots/dashboard.png) | ![Analytics](screenshots/analytics.png) |
+
+| Patient's live token | Waiting-room TV display |
+|---|---|
+| ![Patient token](screenshots/patient-token.png) | ![TV display](screenshots/tv-display.png) |
 
 Patients scan a QR code at the clinic, get a **digital token**, and track their turn **live on their phone**, so they don't have to sit in a crowded waiting room. Clinic staff control the queue from a dashboard, a TV screen shows "Now Serving", and an analytics page shows how the clinic is doing.
 
